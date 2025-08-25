@@ -1,0 +1,36 @@
+
+[
+
+    {
+        "id": 1,
+        "title": "Buy groceries",
+        "description": "Milk, Bread, Eggs, Butter",
+        "responsable": "Alice",
+        "status": "pending",
+        "dueDate": "2024-07-01"
+    },
+    {
+        "id": 2,
+        "title": "Finish project report",
+        "description": "Complete the final draft of the project report",
+        "responsable": "Bob",
+        "status": "in-progress",
+        "dueDate": "2024-06-30"
+    },
+    {
+        "id": 3,
+        "title": "Schedule dentist appointment",
+        "description": "Call the dentist to schedule a check-up",
+        "responsable": "Charlie",
+        "status": "completed",
+        "dueDate": "2024-06-25"
+    },
+    {
+        "id": 4,
+        "title": "Plan weekend trip",
+        "description": "Research destinations and book accommodations",
+        "responsable": "Diana",
+        "status": "pending",
+        "dueDate": "2024-07-05"
+    }
+]
